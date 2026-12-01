@@ -26,8 +26,8 @@ Do not hunt defects and run the last check at the same time. With lanekeeper, `l
 
 ## 4. Tag
 
-- [ ] The version file and the changelog are updated
-- [ ] The tag is on the commit named in the evidence file
+- [ ] The version file and the changelog are updated (docs and version commits after the freeze commit)
+- [ ] The tag is on the version bump commit. From the commit named in the evidence file (the freeze commit) to the tag, only docs and version files changed (`git diff --name-only <freeze commit> <tag>`)
 
 ## 5. Release notes
 
