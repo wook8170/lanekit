@@ -38,6 +38,7 @@ const ALWAYS_CREATED = [
   '.githooks/pre-push',
   '.lanekit/init-suggestions/memory/MEMORY.md',
   '.lanekit/init-suggestions/release-gates.md',
+  '.lanekit/init-suggestions/final-verify.md',
 ]
 
 test('--yes 가 없으면 계획만 보여 주고 아무것도 쓰지 않는다', async () => {

@@ -14,6 +14,8 @@ lanekit lays a development setup onto a new project in one step. It works togeth
 
 lanekit has no hooks. lanekeeper does the enforcing, and lanekit writes its gate into lanekeeper's gate command and release gates. init and the gate still run on a machine without lanekeeper or wook-skills. In that case init skips the lanekeeper link and leaves the values in the suggestions folder, and `/lanekit:doctor` reports the missing plugins.
 
+The ship final verification order is split the same way. lanekeeper 0.3.0 enforces it with `lanekeeper-final-verify`: e2e to find defects, repair, code freeze, then the gate once on the freeze commit. lanekit gives the settings suggestion for it (`.lanekit/init-suggestions/final-verify.md`) and the "Defect hunt and code freeze" section of the release checklist (`docs/release-checklist.md`).
+
 ## What it does
 
 | Command | What happens |
