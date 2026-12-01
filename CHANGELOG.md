@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0
+
+### Templates
+
+- The release checklist (`docs/release-checklist.md`) starts with a new section, "Defect hunt and code freeze": check the required results first, run the full e2e and merge the fixes, freeze product code, and keep other lanes from starting or stopping test stacks while the last check runs. The full gate section now asks for a run on the freeze commit. The later sections moved down by one.
+- `lanekit init` offers `.lanekit/init-suggestions/final-verify.md`: the `final_verify` settings for lanekeeper 0.3.0 (`lanekeeper-final-verify`), with the lanekit `full` profile as the step 5 gate. lanekit itself still adds no hook; lanekeeper does the enforcing.
+
 ## 0.1.0
 
 First version.

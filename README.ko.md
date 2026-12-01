@@ -14,6 +14,8 @@ lanekit 은 새 프로젝트에 개발 체계를 한 번에 놓는다. Claude Co
 
 lanekit 은 훅을 두지 않는다. 강제는 레인키퍼가 하고, lanekit 은 레인키퍼 설정의 게이트 명령과 출하 관문에 자기 게이트를 적어 넣는다. 레인키퍼나 wook-skills 가 없는 머신에서도 init 과 게이트는 돈다. 이때 init 은 레인키퍼 연결을 건너뛰고 넣을 값을 제안 폴더에 두며, `/lanekit:doctor` 가 빠진 플러그인을 알린다.
 
+출하 최종 검증 순서도 같은 방식으로 나눈다. 결함을 찾는 e2e → 수리 → 코드 동결 → 동결 커밋에서 게이트 1회 순서는 레인키퍼 0.3.0 의 `lanekeeper-final-verify` 가 강제한다. lanekit 은 그 설정 제안(`.lanekit/init-suggestions/final-verify.md`)과 출하 점검표(`docs/release-checklist.md`)의 「결함 찾기와 코드 동결」 절을 준다.
+
 ## 하는 일
 
 | 명령 | 하는 일 |
